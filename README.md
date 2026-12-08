@@ -4,7 +4,7 @@ Computer Science student at Eotvos Lorand University in Budapest, focused on Clo
 
 I build hands-on projects with AWS, Terraform, Linux, Docker, Kubernetes, GitHub Actions, and GitLab CI/CD. My recent work focuses on infrastructure as code, automated delivery pipelines, container orchestration, cloud security, and troubleshooting deployed systems.
 
-I am currently looking for Cloud or DevOps internship opportunities where I can strengthen these skills in a professional environment.
+I am currently looking for internship opportunities where I can strengthen these skills and learn even more, in a professional environment.
 
 ## Certifications
 
